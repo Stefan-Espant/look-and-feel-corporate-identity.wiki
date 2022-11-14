@@ -1,4 +1,4 @@
-## Look and Feel
+## Living Styleguide
 > maandag 14 november 2022
 
 Vandaag trapte we af met de vierde sprint van dit jaar. Een samenwerkingsproject waarbij het ontwikkelen van een living styleguide centraal staat. Samen met mijn twaalf medestudenten die ook net als mij voor Vervoerregio Amsterdam werken, begonnen we met een college over huisstijlen en een planning hoe aankomende drie weken eruit kwamen te zien.
