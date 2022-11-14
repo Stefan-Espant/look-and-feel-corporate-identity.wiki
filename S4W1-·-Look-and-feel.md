@@ -3,7 +3,7 @@
 
 Vandaag trapte we af met de vierde sprint van dit jaar. Een samenwerkingsproject waarbij het ontwikkelen van een living styleguide centraal staat. Samen met mijn twaalf medestudenten die ook net als mij voor Vervoerregio Amsterdam werken, begonnen we met een college over huisstijlen en een planning hoe aankomende drie weken eruit kwamen te zien.
 
-Vervolgens nodigde ik iedereen uit in een Collaborative real-time editor. Als bij Sprint 1 was dat Miro waarin we alle componenten verzamelde die aan een styleguide voldoen. Een aantal voorbeelden hiervan zijn: typografie, kleuren, lay-out, formulieren, interactieve elementen, knoppen en linkjes, menu's en input velden etc. Alles wat we konden vinden om tot één punt uit te komen om een consistente huisstijl uit te komen.
+Vervolgens nodigde ik iedereen uit in een Collaborative real-time editor. Net als bij Sprint 1 was dat Miro waarin we alle componenten verzamelde die aan een styleguide voldoen. Een aantal voorbeelden hiervan zijn: typografie, kleuren, lay-out, formulieren, interactieve elementen, knoppen en linkjes, menu's en input velden etc. Alles wat we konden vinden om tot één punt uit te komen om een consistente huisstijl uit te komen.
 
 Na deze energieslurpende sessie kwamen we weer samen voor een college van Charley over de living styleguide. Dit bracht mij terug naar de goeie oude tijd op het Mediacollege omdat ze een onderwerp aansneed over de concepten achter vertoonde styleguides. Aan ons de taak om te ontcijferen wat het concept achter de huisstijl van Vervoerregio was. 
 
