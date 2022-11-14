@@ -1,6 +1,22 @@
 ## Look and Feel
 > maandag 14 november 2022
 
+Vandaag trapte we af met de vierde sprint van dit jaar. Een samenwerkingsproject waarbij het ontwikkelen van een living styleguide centraal staat. Samen met mijn twaalf medestudenten die ook net als mij voor Vervoerregio Amsterdam werken, begonnen we met een college over huisstijlen en een planning hoe aankomende drie weken eruit kwamen te zien.
+
+Vervolgens nodigde ik iedereen uit in een Collaborative real-time editor. Als bij Sprint 1 was dat Miro waarin we alle componenten verzamelde die aan een styleguide voldoen. Een aantal voorbeelden hiervan zijn: typografie, kleuren, lay-out, formulieren, interactieve elementen, knoppen en linkjes, menu's en input velden etc. Alles wat we konden vinden om tot één punt uit te komen om een consistente huisstijl uit te komen.
+
+Na deze energieslurpende sessie kwamen we weer samen voor een college van Charley over de living styleguide. Dit bracht mij terug naar de goeie oude tijd op het Mediacollege omdat ze een onderwerp aansneed over de concepten achter vertoonde styleguides. Aan ons de taak om te ontcijferen wat het concept achter de huisstijl van Vervoerregio was. 
+
+Tot slot richtte ik in Github de repostitory in voor mijn medecollega's. Zo maakte ik een project aan voor alle user stories, nodigde ik iedereen uit al collaborateur van zowel de repo als het Figma bestand waarin we verder in gingen werken en de huisstijl concreet gingen maken. Tevens maakten we met z'n alle kennis met het gebruik van Branches waarin we gingen parallel gingen werken om het fenomeen merge conflicten te voorkomen. Deze introductie was te danken aan Siem en Tristan. Naast Github overlegden we en verdeelden we de categorieën waaraan iedereen ging werken. Om af te sluiten maakten we een Discord server aan waarin we onze communicatie verder plaats zullen laten vinden.
+
+Vandaag was een leerzame en slopende dag. Tijdens het verzamelen van componenten was iedereen erg aanwezig, ten kosten van de rust en orde die was gevraagd van de opleiding Smart Media production. Ook nam ik traditioneel het voortouw om het project in goede banen te leiden. Ik probeerde goed centraal te staan en de groep op de hoogte te brengen van de stand van zaken. Laat een groep wolven geleid worden door een leeuw en zij zullen zich net zo gedragen. 
+
+Op gegeven moment raakte mijn emmer tijdens deze situatie erg vol door de prikkels die als neutronen van een kilo uranium wegschoten en ik naar iedereen individueel wilde luisteren en antwoorden. Met als kers op de taart mijn docent Krijn met advies half over mij heen walste over het classificeren van componenten. Naar mijn idee bleef ik dat moment relatief kalm, maar wist naderhand wel open kaart te spelen bij externe studeren dat zelfs ik zo mijn limiet heb. Mijn docent vertelde later dat het niet zo bedoeld was en daar dachten wij hetzelfde over.
+
+Tom Poortman kwam later die middag met feedback voor mij om mij te herinneren aan het feit om de balans op te zoeken en passief te wezen en bepaalde situaties alleen te observeren en de teugels een klein beetje te laten vieren. Ik maakte hem duidelijk dat ik dat waardeerde en complimenteerde hem daarop. 
+
+Ik kan met een goed gevoel terugblikken op deze dag. Ik weet nu hoe bepaalde situaties in zwaar weer kunnen belanden en hoe ik hier in mijn positie moet vinden.
+
 ## Differentatie
 > dinsdag 15 november 2022
 
