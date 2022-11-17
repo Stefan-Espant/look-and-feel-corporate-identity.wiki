@@ -17,13 +17,19 @@ Tom Poortman kwam later die middag met feedback voor mij om mij te herinneren aa
 
 Ik kan met een goed gevoel terugblikken op deze dag. Ik weet nu hoe bepaalde situaties in zwaar weer kunnen belanden en hoe ik hier in mijn positie moet vinden.
 
-## Differentatie
+## Differentiatie
 > dinsdag 15 november 2022
+
+Tijdens deze differentiatie dag begonnen we met een live code sessie met Cyd. Ik had de dag daarvoor aangegeven hoe het maken van formulieren mogelijk is. Dit onderwerp sneden we aan en kregen verdere verdieping met het maken daarvan.  
 
 ## Huisstijl responsive toepassen
 > woensdag 16 november 2022
 
-## Differentatie
+Woensdag kregen we een college over responsive huisstijlen, hoe je componenten toepast en consistent de stijl toepast op alle apparaten. Dit viel precies onder het kopje responsive webdesign. 
+
+Na het college kwamen we samen en bespraken we 
+
+## Differentiatie
 > donderdag 17 november 2022
 
 ## Conferentie "Maak het bruikbaar"
