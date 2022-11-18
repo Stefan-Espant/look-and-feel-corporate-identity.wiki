@@ -27,7 +27,7 @@ Tijdens deze differentiatie dag begonnen we met een live code sessie met Cyd. Ik
 
 Woensdag kregen we een college over responsive huisstijlen, hoe je componenten toepast en consistent de stijl toepast op alle apparaten. Dit viel precies onder het kopje responsive webdesign. 
 
-Na het college kwamen we samen en bespraken we 
+Na het college kwamen we samen en bespraken we wie welke componenten op zich nam en 
 
 ## Differentiatie
 > donderdag 17 november 2022
