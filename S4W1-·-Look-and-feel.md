@@ -32,5 +32,7 @@ Na het college kwamen we samen en bespraken we wie welke componenten op zich nam
 ## Differentiatie
 > donderdag 17 november 2022
 
+Op donderdag begonnen we de dag met een E.H.B.O (Eerste Hulp Bij Opmaken) sessie. Vooraf kregen we een gigantisch A2 vel waarop we principes konden inschieten waar we meer uitleg over wilden hebben. Ik kwam zelf met Formulieren en ARIA-labels en bij deze twee zette ik een turf neer. 
+
 ## Conferentie "Maak het bruikbaar"
 > vrijdag 18 november 2022
