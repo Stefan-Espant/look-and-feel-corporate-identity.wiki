@@ -37,7 +37,7 @@ Op donderdag begonnen we de dag met een E.H.B.O (Eerste Hulp Bij Opmaken) sessie
 ## Code/Design-review
 > vrijdag 18 november 2022
 
-Tot slot sloten we de week af met een code en design review. Oorspronkelijk zou de conferentie "Maak het bruikbaar" bijwonen, maar besloot woensdag mijn deelname af te zeggen om de review bij te wonen.
+Tot slot sloten we de week af met een code en design review. Oorspronkelijk zou ik de conferentie "Maak het bruikbaar" bijwonen, maar besloot woensdag mijn deelname af te zeggen om de review bij te wonen. Nu had dit project de meeste prioriteit.
 
 Vandaag zal de boeken voor mij in gaan als een van mijn donkerste momenten. Aangezien ik mijzelf centraal had neergezet om deze groepsopdracht in goede banen te leiden, resulteerde het tot een complete catastrofe. Op vrijdag was het de bedoeling om iedereen zijn pagina met component waaraan iedereen zou werken live zou moeten staan, stonden er dat moment van drie mensen een tussentijdse versie klaar. Github is een uitstekende tool om mee samen te werken, alleen hadden wij en ikzelf nog niet alle kennis ervan. 
 
