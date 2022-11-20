@@ -27,12 +27,22 @@ Tijdens deze differentiatie dag begonnen we met een live code sessie met Cyd. Ik
 
 Woensdag kregen we een college over responsive huisstijlen, hoe je componenten toepast en consistent de stijl toepast op alle apparaten. Dit viel precies onder het kopje responsive webdesign. 
 
-Na het college kwamen we samen en bespraken we wie welke componenten op zich nam en 
+Na het college kwamen we samen en bespraken we wie welke componenten op zich nam.
 
 ## Differentiatie
 > donderdag 17 november 2022
 
 Op donderdag begonnen we de dag met een E.H.B.O (Eerste Hulp Bij Opmaken) sessie. Vooraf kregen we een gigantisch A2 vel waarop we principes konden inschieten waar we meer uitleg over wilden hebben. Ik kwam zelf met Formulieren en ARIA-labels en bij deze twee zette ik een turf neer. 
 
-## Conferentie "Maak het bruikbaar"
+## Code/Design-review
 > vrijdag 18 november 2022
+
+Tot slot sloten we de week af met een code en design review. Oorspronkelijk zou de conferentie "Maak het bruikbaar" bijwonen, maar besloot woensdag mijn deelname af te zeggen om de review bij te wonen.
+
+Vandaag zal de boeken voor mij in gaan als een van mijn donkerste momenten. Aangezien ik mijzelf centraal had neergezet om deze groepsopdracht in goede banen te leiden, resulteerde het tot een complete catastrofe. Op vrijdag was het de bedoeling om iedereen zijn pagina met component waaraan iedereen zou werken live zou moeten staan, stonden er dat moment van drie mensen een tussentijdse versie klaar. Github is een uitstekende tool om mee samen te werken, alleen hadden wij en ikzelf nog niet alle kennis ervan. 
+
+Ik had om merge conflicten te voorkomen voor iedere component een branche aangemaakt, inclusief de afspraak dat iedereen een persoonlijk html- & css bestand zou aanmaken zodat wijzigingen tijdens samenvoegingen en pushen parallel langs elkaar zouden bewegen zodat bugs onmogelijk gemaakt zouden worden. Dat had als gevolg dat veel mensen niet wisten hoe gepusht kon worden van hun eigen branche naar het main kanaal en dus dat veel werk niet live stond. Plus het feit dat ik de 'leider' was dat ik verantwoordelijk voor werd gehouden. 
+
+Ik ben na deze ervaring duidelijker wijzer geworden dat in deze situatie ik niet het voortouw had moeten nemen omdat aan de kant van mijn medestudenten zij passief achterover konden leunen en toekijken waar het schip zou gaan stranden. Hier had ik geen rekening mee gehouden, had ik zelf gedacht dat men initiatief zou tonen en mij op de hoogte zou houden van actuele zaken. Had er dan geen lead aanwezig moeten zijn?  Nee, een project met twaalf mensen is een extreem moeilijke uitdaging, plus het feit dat er een huisstijl opgemaakt moest worden die 'consistent' moet zijn. Twaalf mensen als een kip zonder kop laten coderen is ook geen optie.
+
+Na de sprint review gingen we in een kampvuur sessie evalueren en reflecteren op de afgelopen week hoe het samenwerken is gegaan. Vanuit mijn kant had ik passiever moeten optreden en minder team-lead moeten uithangen zodat mijn medestudenten meer initiatief zouden tonen. Tevens gaf ik mijn team de feedback om actief en direct vragen te stellen bij onduidelijkheden. 
