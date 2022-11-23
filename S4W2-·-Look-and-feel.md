@@ -18,6 +18,8 @@ Woensdag startten we de dag met het college over custom properties, container qu
 
 Voor de deeltaak Styleguide had ik Tim geholpen de navigatie op de styleguide responsive weten te maken. Op mobiel en tablet wilden we de items horizontaal laten scrollen wat minder moeite kost. De dilemma was dat de items niet op een lijn wilden staan. Hier liep hij tegenaan maar ik wist hem hiermee te helpen om de parent element de volgende properties te geven: `display: flex` om de onderliggende elementen flexibel te maken en `flex-direction: column` in te stellen dat alle items op een kolom te krijgen. Dit werkte! 
 
+Tot slot heb ik geprobeerd mijn pagina (layout.html) af te krijgen. Voor vandaag hadden alle vier de elementen een voortoning moeten krijgen hoe het visueel eruit ziet per apparaat en hoe het is opgebouwd in `html` en `css`. 
+
 ## Differentiatie
 > donderdag 24 november 2022
 
