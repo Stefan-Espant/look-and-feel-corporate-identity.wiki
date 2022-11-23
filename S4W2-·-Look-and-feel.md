@@ -8,6 +8,8 @@ Na de workshop kwamen we met alle aanwezigen van het project samen om de week te
 ## Differentiatie
 > dinsdag 22 november 2022
 
+Vandaag tijdens deze differentiatie dag kregen we een uitleg hoe je makkelijk kan samenwerken en code kan pushen in Github zonder merge conflicten te krijgen. Ook vertelde ze hoe je slim en efficiënt kan coderen om overschrijvingen kan voorkomen en hiërarchie kan toepassen. 
+
 ## Workshop CSS voor styleguides
 > woensdag 23 november 2022
 
