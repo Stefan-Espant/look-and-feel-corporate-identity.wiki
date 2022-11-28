@@ -23,5 +23,16 @@ Tot slot heb ik geprobeerd mijn pagina (layout.html) af te krijgen. Voor vandaag
 ## Differentiatie
 > donderdag 24 november 2022
 
+Donderdag werkte ik vanuit huis vanwege een tandarts afspraak. 
+'s Middags koos ik voor de user story 'donkere modus'. Eerst paste ik een knop toe die wisselde tussen de twee modussen.
+In mijn inspector zag ik dat die de class `dark-theme` aan de body toegevoegde, maar had verder geen effect op de website.
+
 ## Code/Design-review over CSS & We ♥ Web met Mikey Casalaina
 > vrijdag 25 november 2022
+
+Vrijdag hielden we de laatste code/design review voor de retrospect waar ik zeven issues bij mensen van andere projecten had geschoten om hun product beter te maken. Issues waren voornamelijk vormgeving-gericht. Zo ontbraken er faviconen op sites, maakten men nog gebruik van absolute eenheden i.p.v. relatieve waardes. 
+
+Later namen we deel aan een "We love web" sessie van Mikey Casalaina over custom wallpapers en maakte hij een wallpaper van een banaan met bewegende ogen. Hij codeerde dit live en ik adviseerde hem in css `aspect-ratio: 1/1;` te gebruiken om een element vierkant te maken. Dit is een functie in css waar hij niet vanaf wist. Hij maakte dit door middel van Svelte; een framework om efficiënter websites te ontwikkelen. Het viel mij op dat Svelte puur te gebruiken is met html, css en javascript.   
+
+Ik sloot de dag af met advies van Krijn over het gebruik van custom properties. De manier hoe ik kleur had gegeven was niet de juiste manier en dat ontdekte ik vanwege de ontwikkeling van de donkere modus van de tool. Ik werd mij ervan bewust dat ik de kleur opnieuw moest gaan toepassen in mijn bestand. Ik ben toen direct op papier naamgeving gaan verzinnen om een universele en semantische betekenis te geven aan de waarde zodat ie binair gebruikt kan worden tussen deze twee modussen.
+
