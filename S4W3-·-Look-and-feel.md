@@ -39,3 +39,13 @@ Tot slot kan een fomrulier worden ingevuld. Een `input` maakt dit mogelijk en da
 
 ## Retrospect Sprint 4
 > vrijdag 2 december 2022
+
+Het was eindelijk zover: de retrospect. Vandaag kwamen de mensen van de Vervoerregio Amsterdam om onze tussenstand te aanschouwen wat wij nu hadden gecodeerd. Ik was als vierde aan de beurt en blies iedereen om ver met mijn werk.
+
+Ik had de volgende userstories getackeld en in mijn product verwerkt:
+* De universele huisstijl elementen die door Santer de Hont (typografie), Siem Postmus & Tristan de Muijnk (Buttons) waren gemaakt. 
+* Een donkere modus voor gebruikers die een dark mode op hun apparaat hebben ingesteld of die 's avonds word geactiveerd.
+* Een veelgevraagde introductietekst op de `index.html` om de gebruiker een toelichting te geven wat er op de website te vinden is.
+* Een nieuwe footer in de stijl van Vervoerregio Amsterdam met een "Back 2 top button"
+* Een zoekbalk om te zoeken naar trefwoorden
+
