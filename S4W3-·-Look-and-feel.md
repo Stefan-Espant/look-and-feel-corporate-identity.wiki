@@ -37,6 +37,8 @@ Tot slot kan een fomrulier worden ingevuld. Een `input` maakt dit mogelijk en da
 ## Deep Dive Differentiatie Donderdag 
 > donderdag 1 december 2022
 
+Deze donderdag kregen we op aanvulling van dinsdag een verdieping in `container queries`. 
+
 ## Retrospect Sprint 4
 > vrijdag 2 december 2022
 
