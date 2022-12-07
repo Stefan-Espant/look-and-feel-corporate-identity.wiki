@@ -51,3 +51,5 @@ Ik had de volgende userstories getackeld en in mijn product verwerkt:
 * Een nieuwe footer in de stijl van Vervoerregio Amsterdam met een "Back 2 top button"
 * Een zoekbalk om te zoeken naar trefwoorden
 
+De feedback die de opdrachtgever had was eerst de introductietekst. Deze bestond uit een lange zin en was moeilijk om te lezen. Zij stelde zichzelf ook de vraag of de tekst aan voldeed aan het B1-niveau. Ik onderbouwde dat wij studenten de tekst aangeleverd zouden krijgen zodat iedereen hetzelfde introductietekstje bezat. Dat benoemde ik en legde ik de bal bij de opdrachtgever. Verder 
+
