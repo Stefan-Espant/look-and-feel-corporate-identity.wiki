@@ -1,4 +1,6 @@
-## Analyseren
+## Je hebt gewerkt volgens de verschillende fases van de development-lifecycle & je hebt je werk gedocumenteerd in de Readme en Wiki (user story, ontwerpbeslissingen, schetsen en code voorbeelden)
+
+### Analyseren
 
 Na de retrospect van 4 november 2022 kregen we allemaal feedback voor het geleverde resultaat.
 Mijn feedback op mijn product luidde alsvolgt:
@@ -12,12 +14,25 @@ Ik koos voor deze sprint de volgende user stories om in mijn product te verwerke
 
 Tevens staat deze sprint een dynamische huisstijl centraal. Zo zal ik mijn site nog meer aan de huisstijl laten voldoen om elementen en componenten die anderen hebben ontworpen en ontwikkeld, in mijn eigen werk toepassen. 
 
-## Ontwerpen
+### Ontwerpen
+Voor het ontwerpen wilde ik een universele omgeving waarin ik samen met mijn teamleden aan de styleguide kon werken en besloot daarom een `Figma` bestand op te zetten waarin ik mijn `layout` ontwierp.
+
+<img width="540" alt="Schermafbeelding 2022-12-12 om 23 33 06" src="https://user-images.githubusercontent.com/89298385/207170027-d364b234-acbb-4f55-aeaf-98dc87b6fc5c.png">
+<br>
+<img width="540" alt="Schermafbeelding 2022-12-12 om 23 36 11" src="https://user-images.githubusercontent.com/89298385/207170029-4351411d-a101-4a30-9557-fb82e7fb69ad.png">
+<br>
+<img width="540" alt="Schermafbeelding 2022-12-12 om 23 32 59" src="https://user-images.githubusercontent.com/89298385/207170023-3ae42f49-0a2a-45a4-917c-dcfdc4b482f0.png">
 
 
 
-## Bouwen
 
-## Integreren
+### Bouwen
 
-## testen
+### Integreren
+
+### testen
+
+
+## De website staat op Github en heeft een live url
+
+[Bezoek de live site](https://stefan-espant.github.io/look-and-feel-corporate-identity/)
