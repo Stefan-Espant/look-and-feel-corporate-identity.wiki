@@ -1,4 +1,4 @@
-## Je hebt gewerkt volgens de verschillende fases van de development-lifecycle & je hebt je werk gedocumenteerd in de Readme en Wiki (user story, ontwerpbeslissingen, schetsen en code voorbeelden)
+## Je hebt gewerkt volgens de verschillende fases van de development-lifecycle incl. de documentatie (user story, ontwerpbeslissingen, schetsen en code voorbeelden)
 
 ### Analyseren
 
