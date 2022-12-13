@@ -46,6 +46,15 @@ Die ziet er in de code alsvolgt eruit:
 
 ### testen
 
+Tot slot testte ik de website of de donkere modus goed werkte bij de instellingen van het device.
+<img width="720" alt="Schermafbeelding 2022-12-06 om 12 15 50" src="https://user-images.githubusercontent.com/89298385/207292816-6fbe4389-8456-4aa6-a5bc-09a8d62995bd.png">
+
+<img width="720" alt="Schermafbeelding 2022-12-06 om 12 18 39" src="https://user-images.githubusercontent.com/89298385/207292826-3f3b38e9-8f3a-44c8-9ad9-ab0a78553924.png">
+
+<img width="720" alt="Schermafbeelding 2022-12-06 om 12 18 01" src="https://user-images.githubusercontent.com/89298385/207292818-4243643c-31bb-4b5e-9750-d2307fce7bd9.png">
+
+<img width="720" alt="Schermafbeelding 2022-12-06 om 12 15 35" src="https://user-images.githubusercontent.com/89298385/207292806-feba0bb4-a2ac-4e8c-b8fb-dadcba5f24e4.png">
+
 
 ## De website staat op Github en heeft een live url
 
