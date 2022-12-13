@@ -23,10 +23,24 @@ Voor het ontwerpen wilde ik een universele omgeving waarin ik samen met mijn tea
 <br>
 <img width="540" alt="Schermafbeelding 2022-12-12 om 23 32 59" src="https://user-images.githubusercontent.com/89298385/207170023-3ae42f49-0a2a-45a4-917c-dcfdc4b482f0.png">
 
-
-
-
 ### Bouwen
+
+Voor de leertaak "Look and Feel" heb ik een aantal `custom properties` aan kleuren en `border-radius` gegeven.
+
+<img width="260" alt="Schermafbeelding 2022-12-13 om 09 42 26" src="https://user-images.githubusercontent.com/89298385/207268143-55ed63e1-f6b7-4a05-bb90-1bce8001a0b8.png">
+
+[Zie de :root section in de style.css](https://github.com/Stefan-Espant/look-and-feel-corporate-identity/blob/492d3b7d19b8d69c38c42bd8a698e9ac5959adfe/styles/style.css#L1-L22)
+
+Om aan te tonen dat ik custom properties heb toegepast, staat hieronder een voorbeeld code in css die aantoont hoe de kleur en border-radius over een `custom property` beschikken.
+
+<img width="360" alt="Schermafbeelding 2022-12-13 om 09 45 27" src="https://user-images.githubusercontent.com/89298385/207268761-dc66adf2-0054-4397-9851-a178bf2f5707.png">
+
+[Zie de leertaak "Look and feel"](https://github.com/Stefan-Espant/look-and-feel-corporate-identity/wiki/Index)
+
+Naast de `media queries` voor de schaalbaarheid heb ik ook een `media query` toegepast voor een donkere modus. 
+Die ziet er in de code alsvolgt eruit:
+
+<img width="260" alt="Schermafbeelding 2022-12-13 om 09 43 57" src="https://user-images.githubusercontent.com/89298385/207268434-9c6efda2-022d-4ea2-a622-92f766d5ad9a.png">
 
 ### Integreren
 
