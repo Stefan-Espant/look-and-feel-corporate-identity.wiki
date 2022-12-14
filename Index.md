@@ -43,6 +43,7 @@ Die ziet er in de code alsvolgt eruit:
 <img width="260" alt="Schermafbeelding 2022-12-13 om 09 43 57" src="https://user-images.githubusercontent.com/89298385/207268434-9c6efda2-022d-4ea2-a622-92f766d5ad9a.png">
 
 ### Integreren
+De integratie had ik doormiddel van Github Pages uitgevoerd en gemonitord door middel van het subitem Actions. 
 
 ### testen
 
