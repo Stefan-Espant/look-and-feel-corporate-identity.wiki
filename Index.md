@@ -27,13 +27,55 @@ Voor het ontwerpen wilde ik een universele omgeving waarin ik samen met mijn tea
 
 Voor de leertaak "Look and Feel" heb ik een aantal `custom properties` aan kleuren en `border-radius` gegeven.
 
-<img width="260" alt="Schermafbeelding 2022-12-13 om 09 42 26" src="https://user-images.githubusercontent.com/89298385/207268143-55ed63e1-f6b7-4a05-bb90-1bce8001a0b8.png">
+```css
+
+:root {
+
+  /* color */
+  --c-primary: #B9005F;
+  --c-default: #fff;
+  --c-light: #fff;
+  --c-accent-primary: #eee;
+  --c-accent-secundary: #888;
+  --c-accent-tetriary: #444;
+  --c-invert: #222;
+  --c-alert: #E30059;
+  --c-warning: #FFD05F;
+  --c-succes: #25AE93;
+  --c-info: #606eb3;
+
+  /* border */
+
+  --border-radius-min: 0.2em;
+  --border-radius-default: 0.4em;
+  --border-radius-round: 50%;
+
+}
+```
 
 [Zie de :root section in de style.css](https://github.com/Stefan-Espant/look-and-feel-corporate-identity/blob/492d3b7d19b8d69c38c42bd8a698e9ac5959adfe/styles/style.css#L1-L22)
 
-Om aan te tonen dat ik custom properties heb toegepast, staat hieronder een voorbeeld code in css die aantoont hoe de kleur en border-radius over een `custom property` beschikken.
+```css
+.categorie {
+  display: inline-block;
+  margin: 0.4em;
+  padding: 0.4em;
+  text-align: center;
+  color: #bbb;
+}
 
-<img width="360" alt="Schermafbeelding 2022-12-13 om 09 45 27" src="https://user-images.githubusercontent.com/89298385/207268761-dc66adf2-0054-4397-9851-a178bf2f5707.png">
+.categorie:hover {
+  background-color: var(--c-default);
+  border-radius: var(--border-radius-default);
+  transition: 0.8s;
+}
+
+.categorie:focus {
+  background-color: var(--c-default);
+  border-radius: var(--border-radius-default);
+  outline: 0.2em solid var(--c-info);
+}
+```
 
 [Zie de leertaak "Look and feel"](https://github.com/Stefan-Espant/look-and-feel-corporate-identity/wiki/Index)
 
