@@ -82,7 +82,30 @@ Voor de leertaak "Look and Feel" heb ik een aantal `custom properties` aan kleur
 Naast de `media queries` voor de schaalbaarheid heb ik ook een `media query` toegepast voor een donkere modus. 
 Die ziet er in de code alsvolgt eruit:
 
-<img width="260" alt="Schermafbeelding 2022-12-13 om 09 43 57" src="https://user-images.githubusercontent.com/89298385/207268434-9c6efda2-022d-4ea2-a622-92f766d5ad9a.png">
+```css
+@media (prefers-color-scheme: dark) {
+  :root {
+    --c-primary: #B9005F;
+    --c-default: #444;
+    --c-light: #fff;
+    --c-accent-primary: #222;
+    --c-accent-secundary: #888;
+    --c-accent-tetriary: #fff;
+    --c-invert: #eee;
+    --c-alert: #E30059;
+    --c-warning: #FFD05F;
+    --c-succes: #25AE93;
+    --c-info: #606eb3;
+  }
+
+  .dark-contrast {
+    --c-alert: #aa0044;
+    --c-warning: #755300;
+    --c-succes: #096351;
+    --c-info: #7183dc;
+    --c-primary: #800041;
+  }
+```
 
 ### Integreren
 De integratie had ik doormiddel van Github Pages uitgevoerd en gemonitord door middel van het subitem Actions. 
